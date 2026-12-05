@@ -73,7 +73,7 @@ body {
 
 .b1 {
     display: grid;
-    grid-template-columns: 120px 1fr;
+    grid-template-columns: 100px 1fr;
     align-items: center;
     gap: 15px;
     background-color: rgb(29, 68, 82);
@@ -84,8 +84,8 @@ body {
 }
 
 .b2 {
-    width: 120px;
-    height: 145px;
+    width: 100px;
+    height: 120px;
     object-fit: cover;
     border-radius: 8px;
 }
@@ -96,7 +96,7 @@ body {
 
 .name {
     color: white;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: bold;
 }
 
@@ -116,8 +116,11 @@ body {
     line-height: 1.5;
 }
 .ph1{
-    width:1470px;
-    margin-top:290px;
+    width:100%;
+    max-width:1100px;
+    height:auto;
+    display:block;
+    margin:60px auto;
     box-shadow: 0px 0px 120px  rgb(29, 68, 82);
 }
 .s1{
@@ -125,6 +128,35 @@ body {
     color:rgb(34, 211, 238);
 }
 .s2{
-    font-size: 41px;
+    font-size: 32px;
     color:white;
+}
+@media (max-width: 900px) {
+    .team-column {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .rows {
+        margin: 100px 18px 0;
+    }
+
+    .a2 {
+        width: 100%;
+        font-size: 30px;
+    }
+
+    .a3 {
+        width: 100%;
+    }
+
+    .team {
+        margin: 100px 15px 0;
+    }
+
+    .team-column {
+        grid-template-columns: 1fr;
+    }
 }
