@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    background-color: rgb(16, 24, 39);
+    color: white;
+    font-family:"Space Grotesk", Arial, sans-serif;
+}
+.rows{
+    margin-left:30px;
+    margin-top:250px;
+}
+.a1{
+    color:rgb(34, 211, 238);
+}
+.a2{
+    color:rgb(34, 211, 238);
+    font-size:36px;
+    width:400px;
+}
+.a3{
+    color:rgb(143, 176, 186);
+    width:350px;
+    font-size:12px;
+}
+.a5 {
+    display: inline-block;
+    border-width: 1px;
+    border-style: solid ;
+    border-color:rgb(55, 75, 90);
+    border-radius: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 15px;
+    padding-left: 15px;
+    font-size: 12px;
+    margin-right: 8px;
+}
+.a6{
+    color:rgb(143, 176, 186);
+}
+.a7{
+    background-color: rgb(34, 211, 238);
+    color:rgb(16, 24, 39);
+    border:none;
+    padding-top: 13px;
+    padding-bottom: 13px;
+    padding-right: 28px;
+    padding-left: 28px;
+    border-radius:13px;
+    box-shadow: 0px 0px 12px rgb(34, 211, 238);
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top:22px;
+    
+}
+.a7:active{
+    background-color: green;
+}
+
+
+
+.team {
+    margin-top: 150px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.team-column {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 19px;
+}
+
+.b1 {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
+    gap: 15px;
+    background-color: rgb(29, 68, 82);
+    padding: 15px;
+    border-radius: 12px;
+    min-height: 180px;
+    box-shadow: 0px 0px 120px black;
+}
+
+.b2 {
+    width: 120px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.b3 {
+    min-width: 0;
+}
+
+.name {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.major {
+    color: rgb(34, 211, 238);
+    font-size: 12px;
+}
+
+.jop {
+    color: white;
+    font-size: 13px;
+}
+
+.info {
+    color: rgb(170, 184, 200);
+    font-size: 11px;
+    line-height: 1.5;
+}
+.ph1{
+    width:1470px;
+    margin-top:290px;
+    box-shadow: 0px 0px 120px  rgb(29, 68, 82);
+}
+.s1{
+    font-size:12px;
+    color:rgb(34, 211, 238);
+}
+.s2{
+    font-size: 41px;
+    color:white;
+}
