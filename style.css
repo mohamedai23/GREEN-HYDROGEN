@@ -160,3 +160,7 @@ body {
         grid-template-columns: 1fr;
     }
 }
+.mail{
+    color:rgb(96, 165, 250);
+    text-decoration:none;
+}
